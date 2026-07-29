@@ -1,0 +1,46 @@
+# Visual Studio / .NET
+.vs/
+[Bb]in/
+[Oo]bj/
+TestResults/
+artifacts/
+publish/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build and dependencies
+node_modules/
+packages/
+vendor/
+dist/
+build/
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.*.local.json
+secrets.json
+*.pubxml
+*.pubxml.user
+*.pfx
+*.p12
+*.pem
+*.key
+*.snk
+
+# Databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+*.bak
+
+# Logs and operating system files
+*.log
+.DS_Store
+Thumbs.db

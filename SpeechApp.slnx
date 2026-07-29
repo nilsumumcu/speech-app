@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SpeechApp.Shared/SpeechApp.Shared.csproj" />
+  <Project Path="SpeechApp.Web/SpeechApp.Web.csproj" />
+  <Project Path="SpeechApp/SpeechApp.csproj" />
+</Solution>
